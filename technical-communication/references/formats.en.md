@@ -5,17 +5,17 @@ Use these as adaptable shapes, not scripts. Keep only the parts the reader needs
 ## Proposal or client reply
 
 1. Greeting when the channel calls for one.
-2. One sentence confirming the intended outcome.
-3. A compact delivery approach in two to five sentences.
-4. One important condition, risk, or validation point.
-5. The smallest concrete next step.
+2. Short outcome confirmation in fresh wording without repeating the brief's checklist.
+3. Value-add details beyond the brief: safeguards (backups, verification, handover notes) or stack/approach ideas.
+4. A small concrete next step prompting for the needed access or details (without deferring scope, pricing, or timing until after review).
+
+Omit trailing periods at the end of paragraphs in freelance proposals.
 
 ```text
-Hello,
-
-I can move the service to the new API without changing the existing client flow. I will map the current endpoints, add the compatibility layer where it is needed, and verify the critical paths in staging before rollout.
-
-The main dependency is the current API contract and a staging credential with the same permissions as production. Please share those so I can confirm scope and timing.
+Hello!
+I can diagnose the network and service logs, apply a working configuration
+Before making changes I will back up the current configs, verify connectivity after the fix, and leave short notes
+Please share SSH access, the service name, and the target port
 ```
 
 ## Status update
